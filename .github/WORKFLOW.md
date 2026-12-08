@@ -127,12 +127,12 @@ plan cannot have protection; there these rules hold by convention.
 - An issue must stand alone: what is wanted, why, and what done looks like.
 - Every open issue carries exactly one state label:
 
-  | Label | Meaning |
-  |---|---|
-  | `needs-triage` | New, not yet assessed |
-  | `needs-info` | Waiting for an answer from the reporter |
+  | Label             | Meaning                                                                                                      |
+  | ----------------- | ------------------------------------------------------------------------------------------------------------ |
+  | `needs-triage`    | New, not yet assessed                                                                                        |
+  | `needs-info`      | Waiting for an answer from the reporter                                                                      |
   | `ready-for-agent` | A work order. Moxie starts an L3 thread for it when Lu kicks the work off; nothing consumes it automatically |
-  | `ready-for-human` | Needs Lu's own action or decision |
+  | `ready-for-human` | Needs Lu's own action or decision                                                                            |
 
 - `blocked` (red) goes on an issue or PR that waits on something outside
   itself, and comes off when it is unblocked. A clean PR that only awaits Lu's
