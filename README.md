@@ -147,3 +147,7 @@ MIT. See [LICENSE](LICENSE).
 ---
 
 *Inspired by the original Bongo Cat meme. Not affiliated with its creators.*
+
+<p align="center">
+  <a href="https://luinbytes.dev"><img src=".github/luinbytes-88x31.gif" width="88" height="31" alt="luinbytes.dev"></a>
+</p>
